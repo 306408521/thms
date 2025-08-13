@@ -1,0 +1,19 @@
+.amap-copyright
+{
+  display: none !important;
+}
+.amap-logo
+{
+visibility: hidden;
+}
+.amap-menu-outer
+{
+  background-color: rgba(0, 109, 117, 0.9) !important;
+  li{
+    color: white;
+    &:hover
+    {
+      background-color: rgba(230, 247, 255, 0.2) !important;
+    }
+  }
+}
